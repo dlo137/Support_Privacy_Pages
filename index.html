@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopMyRoom – Support & Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f5f5f7;
+      color: #1d1d1f;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #fff;
+      border-bottom: 1px solid #e0e0e5;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    header .logo {
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(135deg, #6c63ff, #a78bfa);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+    }
+
+    header h1 {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+
+    header p {
+      font-size: 13px;
+      color: #6e6e73;
+    }
+
+    nav {
+      background: #fff;
+      border-bottom: 1px solid #e0e0e5;
+      display: flex;
+      gap: 0;
+      padding: 0 24px;
+    }
+
+    nav a {
+      display: block;
+      padding: 14px 20px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #6e6e73;
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+      transition: color 0.15s, border-color 0.15s;
+    }
+
+    nav a:hover, nav a.active {
+      color: #6c63ff;
+      border-bottom-color: #6c63ff;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 24px 80px;
+    }
+
+    section {
+      display: none;
+    }
+
+    section.active {
+      display: block;
+    }
+
+    h2 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      letter-spacing: -0.5px;
+    }
+
+    .subtitle {
+      color: #6e6e73;
+      font-size: 15px;
+      margin-bottom: 40px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      border: 1px solid #e0e0e5;
+    }
+
+    .card h3 {
+      font-size: 17px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .card p, .card li {
+      font-size: 15px;
+      color: #3a3a3c;
+    }
+
+    .card ul, .card ol {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    .card li {
+      margin-bottom: 6px;
+    }
+
+    .contact-block {
+      background: linear-gradient(135deg, #6c63ff15, #a78bfa15);
+      border: 1px solid #6c63ff30;
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .contact-block h3 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .contact-block a {
+      display: inline-block;
+      margin-top: 12px;
+      background: #6c63ff;
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 26px;
+      border-radius: 20px;
+      font-size: 15px;
+      font-weight: 500;
+      transition: background 0.15s;
+    }
+
+    .contact-block a:hover { background: #5a52e0; }
+
+    .badge {
+      display: inline-block;
+      background: #e8e8ed;
+      color: #3a3a3c;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-bottom: 14px;
+    }
+
+    .updated {
+      font-size: 13px;
+      color: #aeaeb2;
+      margin-top: -32px;
+      margin-bottom: 40px;
+    }
+
+    footer {
+      text-align: center;
+      color: #aeaeb2;
+      font-size: 13px;
+      padding: 24px;
+      border-top: 1px solid #e0e0e5;
+      background: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🛋</div>
+  <div>
+    <h1>ShopMyRoom</h1>
+    <p>AI Interior Design</p>
+  </div>
+</header>
+
+<nav>
+  <a href="#" class="active" onclick="show('support', this)">Support</a>
+  <a href="#" onclick="show('privacy', this)">Privacy Policy</a>
+</nav>
+
+<main>
+
+  <!-- SUPPORT SECTION -->
+  <section id="support" class="active">
+    <h2>Support</h2>
+    <p class="subtitle">We're here to help you design the room of your dreams.</p>
+
+    <div class="contact-block">
+      <h3>Contact Us</h3>
+      <p style="color:#3a3a3c;font-size:15px;">Have a question or need help? Send us an email and we'll get back to you within 1–2 business days.</p>
+      <a href="mailto:watsonswebagency@gmail.com">watsonswebagency@gmail.com</a>
+    </div>
+
+    <div class="card">
+      <h3>Frequently Asked Questions</h3>
+      <ul>
+        <li><strong>How does the AI design feature work?</strong><br>
+          ShopMyRoom uses AI to analyze your room and suggest furniture, decor, and layout options tailored to your style.</li>
+        <li style="margin-top:12px;"><strong>How do I delete my account?</strong><br>
+          Go to <em>Settings → Account → Delete Account</em> in the app. This will permanently remove your account and all associated data.</li>
+        <li style="margin-top:12px;"><strong>I'm having trouble with in-app purchases.</strong><br>
+          For billing issues, go to <em>Settings → Apple ID → Subscriptions</em> on your iPhone, or contact us directly at the email above.</li>
+        <li style="margin-top:12px;"><strong>Can I use ShopMyRoom on multiple devices?</strong><br>
+          Yes. Sign in with the same account on any iOS device to access your saved rooms and designs.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>App Version & Compatibility</h3>
+      <p>ShopMyRoom requires iOS 16.0 or later. We recommend keeping your app updated to the latest version for the best experience. Updates are available through the App Store.</p>
+    </div>
+  </section>
+
+  <!-- PRIVACY POLICY SECTION -->
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p class="updated">Last updated: April 5, 2026</p>
+
+    <div class="card">
+      <span class="badge">Overview</span>
+      <h3>Our Commitment to Your Privacy</h3>
+      <p>ShopMyRoom ("we," "our," or "us") is committed to protecting your privacy. This policy explains what information we collect, how we use it, and your rights regarding your data. By using ShopMyRoom, you agree to the practices described here.</p>
+    </div>
+
+    <div class="card">
+      <h3>Information We Collect</h3>
+      <p>We may collect the following types of information:</p>
+      <ul>
+        <li><strong>Account Information:</strong> Name and email address when you create an account.</li>
+        <li><strong>Photos & Room Images:</strong> Images you upload to the app for AI design analysis. These are used only to provide the service and are not shared with third parties.</li>
+        <li><strong>Usage Data:</strong> Information about how you use the app (e.g., features accessed, session duration) to improve the experience.</li>
+        <li><strong>Device Information:</strong> Device type, operating system version, and app version for troubleshooting and compatibility.</li>
+        <li><strong>Purchase Information:</strong> Records of in-app purchases processed securely through Apple. We do not store payment card details.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>How We Use Your Information</h3>
+      <ul>
+        <li>To provide and improve the ShopMyRoom service</li>
+        <li>To personalize AI design recommendations</li>
+        <li>To process in-app purchases and subscriptions</li>
+        <li>To respond to support requests</li>
+        <li>To send optional product updates (you may opt out at any time)</li>
+        <li>To comply with legal obligations</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Data Sharing & Disclosure</h3>
+      <p>We do <strong>not</strong> sell your personal data. We may share data only in these limited circumstances:</p>
+      <ul>
+        <li><strong>Service Providers:</strong> Trusted third-party vendors (e.g., cloud hosting, analytics) who process data on our behalf under strict confidentiality agreements.</li>
+        <li><strong>Legal Requirements:</strong> When required by law, court order, or to protect the rights and safety of our users.</li>
+        <li><strong>Business Transfers:</strong> In the event of a merger or acquisition, your data may transfer to the new entity under the same privacy protections.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Data Retention</h3>
+      <p>We retain your personal data for as long as your account is active or as needed to provide services. If you delete your account, we will delete your personal data within 30 days, except where retention is required by law.</p>
+    </div>
+
+    <div class="card">
+      <h3>Your Rights</h3>
+      <p>Depending on your location, you may have the right to:</p>
+      <ul>
+        <li>Access the personal data we hold about you</li>
+        <li>Request correction of inaccurate data</li>
+        <li>Request deletion of your data</li>
+        <li>Opt out of marketing communications</li>
+        <li>Data portability (receive a copy of your data)</li>
+      </ul>
+      <p style="margin-top:10px;">To exercise any of these rights, contact us at <a href="mailto:watsonswebagency@gmail.com" style="color:#6c63ff;">watsonswebagency@gmail.com</a>.</p>
+    </div>
+
+    <div class="card">
+      <h3>Children's Privacy</h3>
+      <p>ShopMyRoom is not directed to children under the age of 13. We do not knowingly collect personal information from children under 13. If we become aware that we have collected data from a child under 13, we will delete it promptly.</p>
+    </div>
+
+    <div class="card">
+      <h3>Security</h3>
+      <p>We implement industry-standard security measures, including encryption in transit (TLS) and at rest, to protect your data. However, no method of transmission over the internet is 100% secure, and we cannot guarantee absolute security.</p>
+    </div>
+
+    <div class="card">
+      <h3>Third-Party Links</h3>
+      <p>The app may contain links to third-party websites or services (e.g., product retailers). We are not responsible for the privacy practices of those third parties and encourage you to review their policies.</p>
+    </div>
+
+    <div class="card">
+      <h3>Changes to This Policy</h3>
+      <p>We may update this Privacy Policy from time to time. We will notify you of significant changes by updating the date at the top of this page or via in-app notification. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+    </div>
+
+    <div class="card">
+      <h3>Contact Us</h3>
+      <p>If you have any questions about this Privacy Policy, please contact us at:<br>
+      <a href="mailto:watsonswebagency@gmail.com" style="color:#6c63ff;">watsonswebagency@gmail.com</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 ShopMyRoom. All rights reserved.
+</footer>
+
+<script>
+  function show(id, link) {
+    document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    link.classList.add('active');
+    return false;
+  }
+</script>
+
+</body>
+</html>
